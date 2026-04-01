@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+groq
+pymupdf
+python-docx
+requests
+beautifulsoup4
+python-multipart

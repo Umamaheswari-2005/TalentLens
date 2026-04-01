@@ -1,0 +1,23 @@
+# Dependencies
+Backend/node_modules/
+Frontend/node_modules/
+
+# Build output
+Frontend/dist/
+
+# Python cache
+python_service/__pycache__/
+python_service/*.py[cod]
+
+# Environment files
+Backend/.env
+python_service/.env
+.env
+
+# Logs
+*.log
+*.err
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
